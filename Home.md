@@ -16,7 +16,7 @@ WARNING: for the moment being, your projects are NOT saved automatically, you MU
 
 When you open a project, the main interface of upmt launches.
 
-## What is a description of an experience?
+# What is a description of an experience?
 ​
 A description is composed of a hierarchical sequence of "moments" (center panel).
 Moments are organized horizontally (meaning that a moment occurs after/before another one), or vertically (meaning that a moment is a sub-moment of its upper moment).
