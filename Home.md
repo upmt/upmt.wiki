@@ -16,37 +16,25 @@ WARNING: for the moment being, your projects are NOT saved automatically, you MU
 
 When you open a project, the main interface of upmt launches.
 
-ICI
-
 ## What is a description of an experience?
 ​
 A description is composed of a hierarchical sequence of "moments" (center panel).
 Moments are organized horizontally (meaning that a moment occurs after/before another one), or vertically (meaning that a moment is a sub-moment of its upper moment).
-A moment is further described by categories taken from the schema (left pane), in which you can add values to the category's properties. For example, one category could be "Bodily feeling", and have a property called "temperature" which could take "hot" or "cold" as values. Descriptemes (ie. text excerpts) are used to justify both the moments and their properties' values. You can use several descriptemes for the same moment, category, or the same property. Before describing an experience, you can highlight with different colors any part of the transcription.
+A moment is further described by categories taken from the synchronic category model (left pane), each category instance can have values for its properties. For example, one category could be "Bodily feeling", and have a property called "temperature" which could take "hot" as a value. Descriptemes (ie. text excerpts from the interview) are used to justify the moments, the categories instances, and their properties' values. You can use several descriptemes for the same moment, category, or property value. Before describing an experience, you can highlight with different colors any part of the transcription.
 
 ## Discovering uPMT
 ​
-At launch, you can choose:
-* to **"Open a selected project”** after you selected a project from the list of recent projects. An example project is available to help you discover the software.
-* to **“Open a project from a file”** by selecting a file with the .upmt extension.
-* or to **“Create a new Project”**. When creating a new project you can select an example hierarchy with existing categories and properties.
-​
-Once you've worked on a project (made a save), this one will be opened automatically at the next software launch.
+uPMT is divided in differents sections.
 
+*  The **Model panel** (left) contains the information required to model the interviews. It includes categories and properties. Like files, categories can be organized in folders. These elements are used for synchronous description of moments. Drag a category on a moment's name to instantiate it.
 
-As you should now see, uPMT is divided in differents sections.
-
-![uPMT software sections](./img/User-Guide/uPMT_sections.png)
-
-*   **1 : Schema Tree** : This section contains the information required to modelize the interviews. It includes categories and properties. They can be organized like files in folders. These elements are used to describe moments in a synchronous way by drag and dropping. You can also drag a moment from the modelisation to create a moment type, it will also appears in the Toolbox panel (section 3).
-
-*   **2 : Interviews panel** : In this section you can find a list of interviews. Theses interviews belong to the project. You can, from there create or switch between interviews.
+*  The **Interview panel (left) ** contains a list of all the interviews of the project. Clicking on an interview opens it on the center panel. New interviews can be added from here.
     
-*   **3 : Toolbox panel** : From this panel, you can create a new moment by dragging "New Moment" in the modelisation space (section 4). Moreover, you can drag moments from the modelisation space to this panel to create moment types. 
+*  The **Toolbox panel** (top) contains useful tools to create a specific analysis of an interview. For instance, you can create a new moment by dragging "New Moment" in the modelisation space.
 
-*   **4 : Modelisation space** : The modeling of the selected interview appears here. A huge majority of the elements contained in this section can be moved/reordered by drag and dropping. See further in this guide for more details.
+*  The **Modeling space** is where the model is created as a organization of moments and instances of categories. A majority of the elements contained in this section can be moved/reordered by drag and dropping. 
 
-* **5 : Interview text area** : Find here the selected interview's text. Some annoting tools are available. You can use them to highlight the text's important parts. 4 colors can be used. You will also find details about the descriptemes that are used in the modeling (underscored characters). From this section, you can drag and drop selected excerpts to use them as descriptemes in the modelisation space (section 4).
+* The **Interview text area** mainly contains the selected interview's text. Some annoting tools are available that allow to color the text's important parts. It is possible to drag and drop selected excerpts into the modeling space to create moments or categories, or further describe existing elements. Right click on a position in the texte gives access to the descriptems it belongs to and the elements they are used to justify. 
 
 ​
 ### How to model an experience described in a transcription?
