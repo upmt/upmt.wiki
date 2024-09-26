@@ -37,7 +37,7 @@ uPMT is divided in differents sections.
 * The **Interview text area** (right) mainly contains the selected interview's text. Some annoting tools are available that allow to color the text's important parts. It is possible to drag and drop selected excerpts into the modeling space to create moments or categories, or further describe existing elements. Right click on a position in the texte gives access to the descriptems it belongs to and the elements they are used to justify. 
 
 ​
-# How to model an experience described in a transcription?
+# How to model the lived experience described in a transcription?
 ​
 The following part assumes you've opened/created a project and are ready to start. The first step is to create a new interview.
 ​
