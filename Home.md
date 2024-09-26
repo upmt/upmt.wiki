@@ -4,7 +4,7 @@ Do not hesitate to contact us if anything in this doc needs improvement. You can
 
 Please bear in mind that the current tool is in an early development phase, and that the documentation may change with modifications in the tool. Laster stable version is [here](https://upmt.github.io/upmt/)
 
-### Welcome page
+# Welcome page
 ​
 This page mainly gives you access to your projects. A project is a set of transcriptions of micro-phenomenology interviews, their respective specific descriptions, and the generic models that are associated.
 
@@ -22,7 +22,7 @@ A description is composed of a hierarchical sequence of "moments" (center panel)
 Moments are organized horizontally (meaning that a moment occurs after/before another one), or vertically (meaning that a moment is a sub-moment of its upper moment).
 A moment is further described by categories taken from the synchronic category model (left pane), each category instance can have values for its properties. For example, one category could be "Bodily feeling", and have a property called "temperature" which could take "hot" as a value. Descriptemes (ie. text excerpts from the interview) are used to justify the moments, the categories instances, and their properties' values. You can use several descriptemes for the same moment, category, or property value. Before describing an experience, you can highlight with different colors any part of the transcription.
 
-## Discovering uPMT
+# Discovering uPMT
 ​
 uPMT is divided in differents sections.
 
@@ -37,7 +37,7 @@ uPMT is divided in differents sections.
 * The **Interview text area** (right) mainly contains the selected interview's text. Some annoting tools are available that allow to color the text's important parts. It is possible to drag and drop selected excerpts into the modeling space to create moments or categories, or further describe existing elements. Right click on a position in the texte gives access to the descriptems it belongs to and the elements they are used to justify. 
 
 ​
-### How to model an experience described in a transcription?
+# How to model an experience described in a transcription?
 ​
 The following part assumes you've opened/created a project and are ready to start. The first step is to create a new interview.
 ​
@@ -79,7 +79,7 @@ Two empty moments should also be available in the modeling space.
 ​
 * **exporting the project**: from the Home page, use the save button of the project.
 ​
-### How to create a model adapted to your description needs?
+# How to create a model adapted to your description needs?
 
 * Add or modify Folders, Categories, and Properties in the model pane.
 ​
