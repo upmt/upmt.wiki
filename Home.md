@@ -1,4 +1,4 @@
-Welcome to the upmt documentation wiki!
+Welcome to the upmt documentation.
 
 Do not hesitate to contact us if anything in this doc needs improvement. You can also report bugs and ask for features [here](https://github.com/upmt/upmt/issues), and dicuss on the [forums](https://github.com/upmt/upmt/discussions). 
 
