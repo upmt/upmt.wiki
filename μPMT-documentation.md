@@ -4,7 +4,7 @@ Do not hesitate to contact us if anything in this doc needs improvement. You can
 
 Please bear in mind that the current tool is in an early development phase, and that the documentation may change with modifications in the tool. Laster stable version is [here](https://upmt.github.io/upmt/)
 
-# Welcome page
+# Home page
 ​
 This page mainly gives you access to your projects. A project is a set of transcriptions of micro-phenomenology interviews, their respective specific descriptions, and the generic models that are associated.
 
