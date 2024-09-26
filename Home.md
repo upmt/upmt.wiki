@@ -2,7 +2,21 @@ Welcome to the upmt documentation wiki!
 
 Do not hesitate to contact us if anything in this doc needs improvement. You can also report bugs and ask for features [here](https://github.com/upmt/upmt/issues), and dicuss on the [forums](https://github.com/upmt/upmt/discussions). 
 
-Please bear in mind that the current tool is in an early development phase, and that the documentation may change with modifications in the tool.
+Please bear in mind that the current tool is in an early development phase, and that the documentation may change with modifications in the tool. Laster stable version is [here](https://upmt.github.io/upmt/)
+
+### Welcome page
+​
+This page mainly gives you access to your projects. A project is a set of transcriptions of micro-phenomenology interviews, their respective specific descriptions, and the generic models that are associated.
+
+When you open the page there are two example projects: the basic example (simple example from [this article](https://clairepetitmengin.fr/onewebmedia/PCS%20-%20Analysis.pdf)) and the RUPTUR example (4 interviews and more complex description). You can play with and modify these projects as you wish, they will be reloaded in their initial state when you relaunch the tool.
+
+The other projects are the projects you have created. You can create them by using the + button and creating a new projet or by opening an existing .upmt file.
+
+WARNING: for the moment being, your projects are NOT saved automatically, you MUST save them in a file (SAVE) and reload (+) when you relaunch the tool, to continue working on them.
+
+When you open a project, the main interface of upmt launches.
+
+ICI
 
 ## What is a description of an experience?
 ​
@@ -90,17 +104,3 @@ Two empty moments should also be now available in the modelisation space (center
 * Use available statistics displayed on each category or property to know if they are useful for the modelisation.
     * A category used 1 time means that it is contained in a moment.
     * A property filled 1 time means that the property value has been filled 1 time. If the category is used 10 times, then this property is maybe not so important.
-​
-### How to change the current project?
-​
-You can open a recent project, or open an existing project by selecting either the "Open recent project" or the "Open project from file" option in the "File" menu.
-
-### Known issues
-
-On the french version of Mac, the shortcut displayed to undo is cmd+W but you must do cmd+Z as usual.
-​
-### Is uPMT available in other languages?
-​
-For the moment uPMT can be used in either English or French.
-​
-*Question?* Send a mail to yannick.prie@univ-nantes.fr
