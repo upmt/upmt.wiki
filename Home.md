@@ -28,67 +28,66 @@ uPMT is divided in differents sections.
 
 *  The **Model panel** (left) contains the information required to model the interviews. It includes categories and properties. Like files, categories can be organized in folders. These elements are used for synchronous description of moments. Drag a category on a moment's name to instantiate it.
 
-*  The **Interview panel (left) ** contains a list of all the interviews of the project. Clicking on an interview opens it on the center panel. New interviews can be added from here.
+*  The **Interview panel** (left)  contains a list of all the interviews of the project. Clicking on an interview opens it on the center panel. New interviews can be added from here.
     
 *  The **Toolbox panel** (top) contains useful tools to create a specific analysis of an interview. For instance, you can create a new moment by dragging "New Moment" in the modelisation space.
 
-*  The **Modeling space** is where the model is created as a organization of moments and instances of categories. A majority of the elements contained in this section can be moved/reordered by drag and dropping. 
+*  The **Modeling space** (center) is where the model is created as a organization of moments and instances of categories. A majority of the elements contained in this section can be moved/reordered by drag and dropping. 
 
-* The **Interview text area** mainly contains the selected interview's text. Some annoting tools are available that allow to color the text's important parts. It is possible to drag and drop selected excerpts into the modeling space to create moments or categories, or further describe existing elements. Right click on a position in the texte gives access to the descriptems it belongs to and the elements they are used to justify. 
+* The **Interview text area** (right) mainly contains the selected interview's text. Some annoting tools are available that allow to color the text's important parts. It is possible to drag and drop selected excerpts into the modeling space to create moments or categories, or further describe existing elements. Right click on a position in the texte gives access to the descriptems it belongs to and the elements they are used to justify. 
 
 ​
 ### How to model an experience described in a transcription?
 ​
 The following part assumes you've opened/created a project and are ready to start. The first step is to create a new interview.
 ​
-* **to create a new interview**: give some metadata and a .txt file containing a transcription of an interview (make sure the file is UTF8 encoded). You can also copy/paste or write the interview directly in a text area.
+* **to create a new interview**: give some metadata (name/id of the interviewee, possibly a date) and either
+** provide a file containing a transcription of an interview 
+** or directly paste the text of the interview. Warning: You can still modify here, but it will not be possible later.
 ​
-* **to edit an interview's metadata**: in the bottom-left space, hover the interview in question, and click on the three dots that appear. You can then click on "Edit".
+* **to edit an interview's metadata**: TODO.
 ​
-* **to highlight (annotate) a transcription excerpt** : use the annotation tools above the text. For the moment, only some colors can be selected.
+* **to highlight (annotate) a transcription excerpt**: use the annotation tools above the text. 
 ​
-* **to remove or modify a highlight (annotation)**: right click on the annotation. A menu opens and will let you remove or change the color.
+* **to remove or modify a highlight (annotation)**: TODO.
 ​
-Two empty moments should also be now available in the modelisation space (center pane).
+Two empty moments should also be available in the modeling space.
 ​
-* **to name or rename a moment**: double click on the text in the upper part, and type the name of the moment. If you type the “space” character a list of all moments’ names will appear, from which you can choose. If you type a few characters the proposed names will contain those. Another way to do it is to click on the moment's three dots icon and click on rename.
+* **to rename a moment**: click on the text in the upper part, and type the new name of the moment. Another way to do it is to click on the moment's menu (three dots icon) and click on rename.
 ​
 * **to create a new moment**, you have multiple possibilities all based on drag and drop. The drop areas are on the left, the right, or under an existing moment. If no moments are created, a drop can be performed in the whole modelisation space. You can create a new moment by drag and drop with one of the following elements :
 ​
     * The "New Moment" in the upper pane. This will create an empty moment.
-    * An excerpt selected with the selection tool from the transcription in the right pane.
-    * An existing category from the left pane.
+    * An excerpt from the transcription in the right panel. This will create an empty moment with this text as a descriptem.
+    * An existing category from the left pane. This will create an moment with an instance of this category.
 
-* **to merge two moment**, you can drag and drop one moment in an other. All descriptems of the dragged moment will be added into the second moment. Categories will also be added if they are not in the second moment. If they are in it, they will be replaced. 
+* **to merge two moment**, you can drag and drop one moment in an other. All descriptems of the dragged moment will be added into the second moment. Categories will also be added. CHECK
 
-* **to create a moment type**, you have two possibilities based on drag and drop. The drop areas are on the Schema Tree or on the Toolbox panel. You can create a new moment type by dragging and dropping a moment from the modelisation space to one of these two specifics areas. 
+* **to reorder moments**, you can drag and drop any moment in any other available position. Drag it from its icon, ans drop it next to or under an existing moment. 
+​
+* **to delete a moment or category**: click on the element's menu (three-dot icon) and then click on "remove".
+​
+* **to further describe a moment**: drag and drop a category from the left pane into it, add descriptems and give values to its properties if needed.  
+​
+* **to add a descriptem** (transcription excerpt) to a moment, category or property: select the selection tool and drag and drop the selected excerpt into a moment, a category, or a property.
+​
+* **to undo/redo any action**: with keyboard and menu TODO
+​
+* **to save the project**: TODO
 
-    * A moment type is based on a moment. It contains the same categories and the same properties of the original moment without any values. You can use this moment type in the differents interviews of your project.
+* **to close a project**: get to the Home page from the top left menu.
+​
+* **exporting the project**: from the Home page, use the save button of the project.
+​
+### How to create a model adapted to your description needs?
 
-* **to reorder moments**, you can drag and drop any moment in any other available position. That is to say, next to or under an existing moment. Make sure you grab the moment from his title to avoid grabbing an element contained inside it.
+* Add or modify Folders, Categories, and Properties in the model pane.
 ​
-* **to delete a moment or category**: click on the element's three-dot icon and then click on "remove".
+* You can move a category or a folder from one folder to another.
 ​
-* **to further describe a moment**: drag and drop a category from the left pane into it, and give values to its properties if needed. Using the “space” character will trigger a list with all the values for those properties. Typing a few characters will display a reduced list. 
+* All the interviews (e.g. descriptions) in a project will use the same model, allowing for comparison between them. 
 ​
-* **to add a descripteme** (transcription excerpt) to a moment, category or property: select the selection tool and drag and drop the selected excerpt into a moment, a category, or a property.
-​
-* **to undo/redo any action**: type Ctrl+Z/Y if you're working on a Windows platform, and Cmd+Z/Y if it's Mac OS or select one of the options of the "Edit" menu.
-​
-* **to save the project** : use the keyboard shortcut Ctrl+S ( if Windows) or Cmd+S (if Mac OS). You can also select the "Save project" option in the "File" menu. If you need to save a project into another directory, you can select the "Save project as" option in the same menu.
-​
-* **exporting the project in CSV format**: click on the "File" tab and select "Export the project".
-​
-### How to create a schema adapted to your description needs?
+* There are statistics displayed for each category to know if they are useful for the modelisation. Eg. 2 / 5 means that the category is used 5 times in total, and 2 times in the current interview
 
-* Add or modify Folders, Moment types, Categories, and Properties in the left pane.
-​
-* You can move a category, a moment type or a folder from one folder to another.
-​
-* You can reorganize the left pane elements as you wish by dragging and dropping them elsewhere. To automatically scroll while dragging and dropping make sure to place the cursor in the spaces above or underneath the tree structure.
-​
-* All the interviews (e.g. descriptions) in a project will use the same schema, allowing for comparison between them. 
-​
-* Use available statistics displayed on each category or property to know if they are useful for the modelisation.
-    * A category used 1 time means that it is contained in a moment.
-    * A property filled 1 time means that the property value has been filled 1 time. If the category is used 10 times, then this property is maybe not so important.
+* It is possible to access the instances of a categorie by clicking on its number of use.
+
