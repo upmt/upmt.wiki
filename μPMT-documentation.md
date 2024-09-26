@@ -1,4 +1,4 @@
-Welcome to the upmt documentation.
+Welcome to the μPMT documentation.
 
 Do not hesitate to contact us if anything in this doc needs improvement. You can also report bugs and ask for features [here](https://github.com/upmt/upmt/issues), and dicuss on the [forums](https://github.com/upmt/upmt/discussions). 
 
@@ -14,7 +14,7 @@ The other projects are the projects you have created. You can create them by usi
 
 WARNING: for the moment being, your projects are NOT saved automatically, you MUST save them in a file (SAVE) and reload (+) when you relaunch the tool, to continue working on them.
 
-When you open a project, the main interface of upmt launches.
+When you open a project, the main interface of μPMT launches.
 
 # What is a description of an episode of lived experience?
 ​
@@ -22,9 +22,9 @@ A description is composed of a hierarchical sequence of "moments" (center panel)
 Moments are organized horizontally (meaning that a moment occurs after/before another one), or vertically (meaning that a moment is a sub-moment of its upper moment).
 A moment is further described by categories taken from the synchronic category model (left pane), each category instance can have values for its properties. For example, one category could be "Bodily feeling", and have a property called "temperature" which could take "hot" as a value. Descriptemes (ie. text excerpts from the interview) are used to justify the moments, the categories instances, and their properties' values. You can use several descriptemes for the same moment, category, or property value. Before describing an experience, you can highlight with different colors any part of the transcription.
 
-# Discovering uPMT
+# Discovering μPMT
 ​
-uPMT is divided in differents sections.
+μPMT is divided in differents sections.
 
 *  The **Model panel** (left) contains the information required to model the interviews. It includes categories and properties. Like files, categories can be organized in folders. These elements are used for synchronous description of moments. Drag a category on a moment's name to instantiate it.
 
