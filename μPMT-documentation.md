@@ -35,7 +35,6 @@ A moment is further described by categories taken from the synchronic category m
 *  The **Modeling space** (center) is where the model is created as a organization of moments and instances of categories. A majority of the elements contained in this section can be moved/reordered by drag and dropping. 
 
 * The **Interview text area** (right) mainly contains the selected interview's text. Some annoting tools are available that allow to color the text's important parts. It is possible to drag and drop selected excerpts into the modeling space to create moments or categories, or further describe existing elements. Right click on a position in the texte gives access to the descriptems it belongs to and the elements they are used to justify. 
-
 ​
 # How to model the lived experience described in a transcription?
 ​
