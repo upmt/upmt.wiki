@@ -2,17 +2,19 @@ Welcome!
 
 Do not hesitate to contact us if anything in this doc needs improvement. You can also report bugs and ask for features [here](https://github.com/upmt/upmt/issues), and dicuss on the [forums](https://github.com/upmt/upmt/discussions). 
 
-Please bear in mind that the current tool is in an early development phase, and that the documentation may change with modifications in the tool. Laster stable version is [here](https://upmt.github.io/upmt/)
+Please bear in mind that the current tool is in an early development phase, and that the documentation may change with modifications in the tool. Laster stable version is [here](https://upmt.github.io/upmt/). The application is downloaded from the web each time you access it, and runs on your computer, in your browser.
 
 # Home page
 ​
-This page mainly gives you access to your projects. A project is a set of transcriptions of micro-phenomenology interviews, their respective specific descriptions, and the generic models that are associated.
+This page opens when you launch the application. It mainly gives you access to your projects. A project is a set of transcriptions of micro-phenomenology interviews, their respective specific descriptions, and the generic models that are associated.
 
-When you open the page there are two example projects: the basic example (simple example from [this article](https://clairepetitmengin.fr/onewebmedia/PCS%20-%20Analysis.pdf)) and the RUPTUR example (4 interviews and more complex description). You can play with and modify these projects as you wish, they will be reloaded in their initial state when you relaunch the tool.
+When you open the page there is one example project, extended from the simple modeling example proposed in [this article](https://clairepetitmengin.fr/onewebmedia/PCS%20-%20Analysis.pdf)). You can play with and modify this example project as you wish, it will always be reloaded in its initial state when you relaunch the tool.
 
 The other projects are the projects you have created. You can create them by using the + button and creating a new projet or by opening an existing .upmt file.
 
-WARNING: for the moment being, your projects are NOT saved automatically, you MUST save them in a file (SAVE) and reload (+) when you relaunch the tool, to continue working on them.
+Any project you have created is saved in the permanent storage place of your web browser. This means than the data never leaver your computer. When you use the "Save" command, the current state of the project is versioned and stored, and you can access it again the next time you open uPMT in your browser. To save the data in a file on your hard drive, you need to use the "Download" command, which will create a .upmt file that you can then for example exchange with colleagues, store in an archive, or open with another browser.
+
+IMPORTANT: for the moment being, their is no auto-save feature in the tool, meaning you NEED to save the project each time you feel the need, by using the various SAVE buttons or links.
 
 When you open a project, the main interface of μPMT launches.
 
@@ -20,7 +22,11 @@ When you open a project, the main interface of μPMT launches.
 ​
 A description is composed of a hierarchical sequence of "moments" (center panel).
 Moments are organized horizontally (meaning that a moment occurs after/before another one), or vertically (meaning that a moment is a sub-moment of its upper moment).
-A moment is further described by categories taken from the synchronic category model (left pane), each category instance can have values for its properties. For example, one category could be "Bodily feeling", and have a property called "temperature" which could take "hot" as a value. Descriptemes (ie. text excerpts from the interview) are used to justify the moments, the categories instances, and their properties' values. You can use several descriptemes for the same moment, category, or property value. Before describing an experience, you can highlight with different colors any part of the transcription.
+A moment is further described by specific synchronic categories related to the generic synchronic category model (left pane). These categories can be organized in on or several hierarchies. For example, one specific synchronic category could be "Bodily feeling", and be in agregation relation with a category called "temperature", which could then be specialized in a "Hot" category, along a 3-levels hiearchy. 
+
+Descriptems (ie. text excerpts from the interview) are used to justify the existence of the moments and the specific synchronic categories. You can use several descriptems for any moment or specific category. 
+
+Before modeling the experience described in the transcription of a micro-phenomenological interview, you can highlight any part of the transcription with different colors, helping you decide which parts of the text may be later usedx@ as descriptems.
 
 # Discovering μPMT
 ​
