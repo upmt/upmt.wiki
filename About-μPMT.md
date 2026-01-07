@@ -6,5 +6,5 @@ The present version of the tool, also named μPMT2, is the result of the full re
 
 The development of this version of μPMT was made possible by a 2023 grant from [Mind and Life Europe](https://mindandlife-europe.org/) obtained by Jie Gao, PhD Student at the Swiss Federal Institute of Technology (EPFL), Lausanne, Switzerland, entitled "Towards an engaged ethnography of Intersubjectivity in experience research through the design of a Collaborative Microphenomenology Modelling Tool".
 
-If you wish to participate to the maintenance and development of μPMT, please consider adding extra funding in research projects proposals dedicated to funding engineering manpower, and/or contribute with engineering.
+The maintenance and development of μPMT require regular funding. Get in touch with us (Yannick Prié or Olivier Aubert) if you wish to contribute, or if you have specific features that you can sponsor. Please consider adding extra funding in research projects proposals dedicated to funding engineering manpower, and/or also contribute with engineering.
 
