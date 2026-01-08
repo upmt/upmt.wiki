@@ -28,9 +28,9 @@ Descriptems (ie. text excerpts from the interview) are used to justify the exist
 
 Before modeling the experience described in the transcription of a micro-phenomenological interview, you can highlight any part of the transcription with different colors, helping you decide which parts of the text may be later usedx@ as descriptems.
 
-# Discovering μPMT
+# Discovering the project editor
 ​
-the μPMT project editor view is divided in different sections.
+The μPMT project editor view is divided in different sections.
 
 *  The **Interview panel** (left)  contains a list of all the interviews of the project. Clicking on an interview opens it on the center panel. New interviews can be added from here.
 
