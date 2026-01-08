@@ -1,6 +1,6 @@
 Welcome!
 
-Do not hesitate to contact us if anything in this doc needs improvement. You can also report bugs and ask for features [here](https://github.com/upmt/upmt/issues), and dicuss on the [forums](https://github.com/upmt/upmt/discussions). 
+Do not hesitate to contact us if anything in this doc needs improvement. You can also report bugs and ask for features [here](https://github.com/upmt/upmt/issues), and dicuss on the [forums](https://github.com/upmt/upmt/discussions). You can have more info on the project in the (https://github.com/upmt/upmt/wiki/About-%CE%BCPMT)(about section).  
 
 Please bear in mind that the current tool is in an early development phase, and that the documentation may change with modifications in the tool. Laster stable version is [here](https://upmt.github.io/upmt/). The application is downloaded from the web each time you access it, and runs on your computer, in your browser.
 
@@ -14,9 +14,9 @@ The other projects are the projects you have created. You can create them by usi
 
 Any project you have created is saved in the permanent storage place of your web browser. This means than the data never leaver your computer. When you use the "Save" command, the current state of the project is versioned and stored, and you can access it again the next time you open uPMT in your browser. To save the data in a file on your hard drive, you need to use the "Download" command, which will create a .upmt file that you can then for example exchange with colleagues, store in an archive, or open with another browser.
 
-IMPORTANT: for the moment being, their is no auto-save feature in the tool, meaning you NEED to save the project each time you feel the need, by using the various SAVE buttons or links.
+IMPORTANT: for the moment being, their is no auto-save feature in the tool, meaning you NEED to save the project each time you feel the need, by using the various SAVE buttons, or the keyboard shortcut CTRL-S.
 
-When you open a project, the main interface of μPMT launches.
+When you open a project, the main interface of μPMT launches. From there you can access the Home page by clicking on the top-left Home icon.
 
 # What is a description of an episode of lived experience?
 ​
@@ -30,59 +30,66 @@ Before modeling the experience described in the transcription of a micro-phenome
 
 # Discovering μPMT
 ​
-μPMT is divided in differents sections.
-
-*  The **Model panel** (left) contains the information required to model the interviews. It includes categories and properties. Like files, categories can be organized in folders. These elements are used for synchronous description of moments. Drag a category on a moment's name to instantiate it.
+the μPMT project editor view is divided in different sections.
 
 *  The **Interview panel** (left)  contains a list of all the interviews of the project. Clicking on an interview opens it on the center panel. New interviews can be added from here.
+
+*  The **Generic synchronic model panel** (left) gives access to the generic synchronic model built from all the specific synchronic models in the project. It is called "Merged global generic model". It is composed of generic synchronic categories organized in a hierarchy, with three types of relations: generic abstraction, specialization, aggregation. For each category there are 2 number: the number of specific categories (instances) in the diachronic/synchronic specific model in the middle pane, and total number for all models diachronic/synchronic specific models. Clicking on these number gives access to the corresponding modeling elements in the middle pane. The generic synchronic categories can be reused (instanciated) by drag and dropping them in a specific synchronic model. The overview draws the hierarchy.
+
+* The **diachronic/synchronic modeling space** (middle) is where the diachronic/synchronic model of an interview is created. A majority of the elements contained in this section can be moved/reordered by simple drag and dropping. This space is composed of two parts. 
+
+** The top part shows the general diachronic / synchronic model corresponding to the current interview. It is a sequential hierarchy of moments (diachronic specific categories). Each moment ha a name, it can be associated to descriptems justifying its existence, and have an associated specific synchronic model, which is represented as a miniature. 
+
+** The bottom part is the editor of the specific synchronic description of a moment. It allows to consult and modify the specific synchronic categories composing the specific synchronic model, their descriptems, and how they are organized in a hierarchy.
     
-*  The **Toolbox panel** (top) contains useful tools to create a specific analysis of an interview. For instance, you can create a new moment by dragging "New Moment" in the modelisation space.
-
-*  The **Modeling space** (center) is where the model is created as a organization of moments and instances of categories. A majority of the elements contained in this section can be moved/reordered by drag and dropping. 
-
-* The **Interview text area** (right) mainly contains the selected interview's text. Some annoting tools are available that allow to color the text's important parts. It is possible to drag and drop selected excerpts into the modeling space to create moments or categories, or further describe existing elements. Right click on a position in the texte gives access to the descriptems it belongs to and the elements they are used to justify. 
+* The **Interview text area** (right) mainly contains the selected interview's text. Some annotating tools are available that allow to color the text's important parts. It is possible to drag and drop selected excerpts into the modeling space to create moments or categories, or further describe existing elements. Right click on a position in the texte gives access to the descriptems it is related to, and to the elements they are used to justify. 
 ​
 # How to model the lived experience described in a transcription?
+
+If you want that the modeling elements you create are associated to your name instead of "anonymous", click on the top-right user button, and type your name. Each modeling element you create will be associated with the chosen name, a creation date, and the date of the last modification. 
 ​
-The following part assumes you've opened/created a project and are ready to start. The first step is to create a new interview.
+The following part assumes you've opened/created a project and are ready to start. 
+
+The first step is to create a new interview.
 ​
 * **to create a new interview**: give some metadata (name/id of the interviewee, possibly a date) and either
 ** provide a file containing a transcription of an interview 
-** or directly paste the text of the interview. Warning: You can still modify here, but it will not be possible later.
-​
-* **to edit an interview's metadata**: TODO.
-​
+** or directly paste the text of the interview. Warning: You can still modify the text here, but it will not be possible later.
+​​
 * **to highlight (annotate) a transcription excerpt**: use the annotation tools above the text. 
 ​
-* **to remove or modify a highlight (annotation)**: TODO.
+* **to remove or modify a highlight (annotation)**: right-click on it and use the bin icon.
 ​
-Two empty moments should also be available in the modeling space.
+One empty moments should also be available in the modeling space.
 ​
-* **to rename a moment**: click on the text in the upper part, and type the new name of the moment. Another way to do it is to click on the moment's menu (three dots icon) and click on rename.
-​
-* **to create a new moment**, you have multiple possibilities all based on drag and drop. The drop areas are on the left, the right, or under an existing moment. If no moments are created, a drop can be performed in the whole modelisation space. You can create a new moment by drag and drop with one of the following elements :
-​
-    * The "New Moment" in the upper pane. This will create an empty moment.
-    * An excerpt from the transcription in the right panel. This will create an empty moment with this text as a descriptem.
-    * An existing category from the left pane. This will create an moment with an instance of this category.
+* **to rename a moment**: click on the text in the upper part, and type the new name of the moment. 
 
-* **to merge two moment**, you can drag and drop one moment in an other. All descriptems of the dragged moment will be added into the second moment. Categories will also be added. CHECK
+* **to add a comment on a moment**: click on the comment icon, then type your comment. The comment icon will turn black if there is a comment.
+
+* **to add a color to a moment**: click on the pen icon, and select a color. TODO_CHECK: how to deselect a color.
+
+* **to add a descriptem to a moment**: select a excerpt of the text in the right pane, and drag and drop on the moment.
+
+* **to create a new moment**, you have multiple possibilities. 
+
+** Click on the "+" button in one of the three areas around an existing moment: on the left (the new moment will be before), on the right (the new moment will be after), or under it (the new moment will be temporally contained into).
+
+** Use drag and drop. You can create a new moment by drag and dropping on one of the three areas either the "New Moment" element (this will create an empty moment), or an excerpt from the transcription (this will create an empty moment with this text as a descriptem). 
+
+** TODO_CHECK: If no moments are created, a drop can be performed in the whole modelization space. 
+
+[**to merge two moment**: you can drag and drop one moment in an other. All descriptems of the dragged moment will be added into the second moment. Categories will also be added. CHECK]: # 
 
 * **to reorder moments**, you can drag and drop any moment in any other available position. Drag it from its icon, ans drop it next to or under an existing moment. 
 ​
-* **to delete a moment or category**: click on the element's menu (three-dot icon) and then click on "remove".
+* **to delete a moment or category**: click on the element's menu (three-dot icon) and then click on "delete".
 ​
-* **to further describe a moment**: drag and drop a category from the left pane into it, add descriptems and give values to its properties if needed.  
-​
-* **to add a descriptem** (transcription excerpt) to a moment, category or property: select the selection tool and drag and drop the selected excerpt into a moment, a category, or a property.
-​
-* **to undo/redo any action**: with keyboard and menu TODO
-​
-* **to save the project**: TODO
+* **to describe synchronically a moment**: click on the bottom zone (with the tree icon) to open the specific synchronic model associated to this moment.   
 
-* **to close a project**: get to the Home page from the top left menu.
+* **to undo/redo any action**: with keyboard and menu [NOT AVAILABLE YET]
 ​
-* **exporting the project**: from the Home page, use the save button of the project.
+* **to save the project**: click on the top-middle "Clich here to save" button, or use shortcut (CTRL-X)
+
 ​
 # How to create a model adapted to your description needs?
 
