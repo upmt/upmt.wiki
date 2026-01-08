@@ -51,8 +51,8 @@ The following part assumes you've opened/created a project and are ready to star
 The first step is to create a new interview.
 ​
 * **to create a new interview**: give some metadata (name/id of the interviewee, possibly a date) and either
-** provide a file containing a transcription of an interview 
-** or directly paste the text of the interview. Warning: You can still modify the text here, but it will not be possible later.
+    * provide a file containing a transcription of an interview 
+    * or directly paste the text of the interview. Warning: You can still modify the text here, but it will not be possible later.
 ​​
 * **to highlight (annotate) a transcription excerpt**: use the annotation tools above the text. 
 ​
