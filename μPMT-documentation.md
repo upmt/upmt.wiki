@@ -37,9 +37,7 @@ The μPMT project editor view is divided in different sections.
 *  The **Generic synchronic model panel** (left) gives access to the generic synchronic model built from all the specific synchronic models in the project. It is called "Merged global generic model". It is composed of generic synchronic categories organized in a hierarchy, with three types of relations: generic abstraction, specialization, aggregation. For each category there are 2 number: the number of specific categories (instances) in the diachronic/synchronic specific model in the middle pane, and total number for all models diachronic/synchronic specific models. Clicking on these number gives access to the corresponding modeling elements in the middle pane. The generic synchronic categories can be reused (instanciated) by drag and dropping them in a specific synchronic model. The overview draws the hierarchy.
 
 * The **diachronic/synchronic modeling space** (middle) is where the diachronic/synchronic model of an interview is created. A majority of the elements contained in this section can be moved/reordered by simple drag and dropping. This space is composed of two parts. 
-
 ** The top part shows the general diachronic / synchronic model corresponding to the current interview. It is a sequential hierarchy of moments (diachronic specific categories). Each moment ha a name, it can be associated to descriptems justifying its existence, and have an associated specific synchronic model, which is represented as a miniature. 
-
 ** The bottom part is the editor of the specific synchronic description of a moment. It allows to consult and modify the specific synchronic categories composing the specific synchronic model, their descriptems, and how they are organized in a hierarchy.
     
 * The **Interview text area** (right) mainly contains the selected interview's text. Some annotating tools are available that allow to color the text's important parts. It is possible to drag and drop selected excerpts into the modeling space to create moments or categories, or further describe existing elements. Right click on a position in the texte gives access to the descriptems it is related to, and to the elements they are used to justify. 
@@ -71,9 +69,7 @@ One empty moments should also be available in the modeling space.
 * **to add a descriptem to a moment**: select a excerpt of the text in the right pane, and drag and drop on the moment.
 
 * **to create a new moment**, you have multiple possibilities. 
-
 ** Click on the "+" button in one of the three areas around an existing moment: on the left (the new moment will be before), on the right (the new moment will be after), or under it (the new moment will be temporally contained into).
-
 ** Use drag and drop. You can create a new moment by drag and dropping on one of the three areas either the "New Moment" element (this will create an empty moment), or an excerpt from the transcription (this will create an empty moment with this text as a descriptem). 
 
 ** TODO_CHECK: If no moments are created, a drop can be performed in the whole modelization space. 
