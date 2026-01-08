@@ -26,7 +26,7 @@ A moment is further described by specific synchronic categories related to the g
 
 Descriptems (ie. text excerpts from the interview) are used to justify the existence of the moments and the specific synchronic categories. You can use several descriptems for any moment or specific category. 
 
-Before modeling the experience described in the transcription of a micro-phenomenological interview, you can highlight any part of the transcription with different colors, helping you decide which parts of the text may be later usedx@ as descriptems.
+Before modeling the experience described in the transcription of a micro-phenomenological interview, you can highlight any part of the transcription with different colors, helping you decide which parts of the text may be later used as descriptems.
 
 # Discovering the project editor
 ​
@@ -68,6 +68,8 @@ One empty moments should also be available in the modeling space.
 
 * **to add a descriptem to a moment**: select a excerpt of the text in the right pane, and drag and drop on the moment.
 
+* **to access a descriptem and/or modify it**: click on the descriptem icon ('')to highlight the descriptem in the right pane, click on the text of the descriptem to see it in a dedicated window with some context (text before and after), from where you can also modify it by reselecting the adequate text and validating.
+
 * **to create a new moment**, you have multiple possibilities. 
 ** Click on the "+" button in one of the three areas around an existing moment: on the left (the new moment will be before), on the right (the new moment will be after), or under it (the new moment will be temporally contained into).
 ** Use drag and drop. You can create a new moment by drag and dropping on one of the three areas either the "New Moment" element (this will create an empty moment), or an excerpt from the transcription (this will create an empty moment with this text as a descriptem). 
@@ -87,15 +89,38 @@ One empty moments should also be available in the modeling space.
 * **to save the project**: click on the top-middle "Clich here to save" button, or use shortcut (CTRL-X)
 
 ​
-# How to create a model adapted to your description needs?
+# How to create a specific synchronic model?
 
-* Add or modify Folders, Categories, and Properties in the model pane.
-​
-* You can move a category or a folder from one folder to another.
-​
-* All the interviews (e.g. descriptions) in a project will use the same model, allowing for comparison between them. 
-​
-* There are statistics displayed for each category to know if they are useful for the modelisation. Eg. 2 / 5 means that the category is used 5 times in total, and 2 times in the current interview
+* Click on "new category" button, or drag and drop a generic synchronic category from left panel, or drag and drop a descriptem. This will create a new category respectively with the name SSCi (Specific Synchronic Category i), or with the name of the dropped generic category (instance), or with the SSCi name, but already associated to the descriptem.
 
-* It is possible to access the instances of a categorie by clicking on its number of use.
+* Rename categories by clicking on the name. Explore available names with text completion. When reusing an existing generic category, reuse useful subcategories by ticking them.
 
+* Associate colors and comment to categories.
+
+* Delete categories using the dotted menu. Note that you can also delete the whole sub-hierarchy
+
+* Each SSC can be associated to descriptems. The number in the category correspond to the number of descriptems. Click on the number to show / hide the descriptems. 
+
+* Add a new child category 
+** by drag and dropping a generic category on an existing category
+** by clicking on the "+" button on the sub-relation of an existing category
+** by using the menu on the sub-relation of an existing category
+
+* Add a parent category by clicking on the area on the right / top of an existing category
+
+* Drag a specific synchronic category and drop it on a moment to copy it and all its sub-categories
+
+* Toggle horizontal / vertical disposition using the arrow buttons
+
+
+# Misc
+
+* All the comments are accessible in the right panel, by clicking on the "<< comment_icon" under the user icon. Clicking on the icon of the commented element highlights it in the model.
+
+* Experimental views
+** Global diachronic view: the diachronic models for all the interviews
+** Descriptems: a table containing all the descriptems and associated information
+
+* Currently designed / developed, **not to be used in production projects**
+** Detached models: synchronic generic models detached from the interviews that they were created from. Will be useful for collaborative work
+** Generic Diachronic Categories: create a hierarchy using a specific syntax in the comments of moments. /A/B in a moment named C means that it is an instance of two generic diachronic moments organized hierarchically called A and B
