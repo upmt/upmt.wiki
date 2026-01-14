@@ -1,6 +1,6 @@
 Welcome!
 
-Do not hesitate to contact us if anything in this doc needs improvement. You can also report bugs and ask for features [here](https://github.com/upmt/upmt/issues), and dicuss on the [forums](https://github.com/upmt/upmt/discussions). You can have more info on the project in the (https://github.com/upmt/upmt/wiki/About-%CE%BCPMT)(about section).  
+Do not hesitate to contact us if anything in this doc needs improvement. You can also report bugs and ask for features [here](https://github.com/upmt/upmt/issues), and dicuss on the [forums](https://github.com/upmt/upmt/discussions). You can have more info on the project in the [https://github.com/upmt/upmt/wiki/About-%CE%BCPMT](about section).  
 
 Please bear in mind that the current tool is in an early development phase, and that the documentation may change with modifications in the tool. Laster stable version is [here](https://upmt.github.io/upmt/). The application is downloaded from the web each time you access it, and runs on your computer, in your browser.
 
