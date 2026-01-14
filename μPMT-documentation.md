@@ -74,8 +74,6 @@ One empty moments should also be available in the modeling space.
     * Click on the "+" button in one of the three areas around an existing moment: on the left (the new moment will be before), on the right (the new moment will be after), or under it (the new moment will be temporally contained into).
     * Use drag and drop. You can create a new moment by drag and dropping on one of the three areas either the "New Moment" element (this will create an empty moment), or an excerpt from the transcription (this will create an empty moment with this text as a descriptem). 
 
-** TODO_CHECK: If no moments are created, a drop can be performed in the whole modelization space. 
-
 [**to merge two moment**: you can drag and drop one moment in an other. All descriptems of the dragged moment will be added into the second moment. Categories will also be added. CHECK]: # 
 
 * **to reorder moments**, you can drag and drop any moment in any other available position. Drag it from its icon, ans drop it next to or under an existing moment. 
