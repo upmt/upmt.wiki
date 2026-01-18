@@ -58,7 +58,7 @@ The first step is to create a new interview.
 ​
 * **to remove or modify a highlight (annotation)**: right-click on it and use the bin icon.
 ​
-One empty moments should also be available in the modeling space.
+One empty moment should be available in the modeling space.
 ​
 * **to rename a moment**: click on the text in the upper part, and type the new name of the moment. 
 
@@ -95,6 +95,13 @@ One empty moments should also be available in the modeling space.
 
 * Associate colors and comment to categories.
 
+* Change the type of abtraction relation by clicking on the menu of the relation (three dots). Three abstractions are available 
+** generic abstraction (default)
+** aggregation abstraction (e.g. to express that a category has an attribute)
+** specialization abstraction (e.g. to express that a category has an associated value)
+
+* Add a criterion to explain a relation by clicking on the text zone above it.
+
 * Delete categories using the dotted menu. Note that you can also delete the whole sub-hierarchy
 
 * Each SSC can be associated to descriptems. The number in the category correspond to the number of descriptems. Click on the number to show / hide the descriptems. 
@@ -112,6 +119,14 @@ One empty moments should also be available in the modeling space.
 
 
 # Misc
+
+* All main modeling elements are associated to an icon on the left of their name
+** specific synchronic categories (SSC) have a white S
+** generic synchronic categories have a black S
+** specific diachronic categories (moments) have a white D
+** generic diachronic categories have a black D (not available now)
+
+* Clicking on the icon of a modeling element toggles the highlight of this element
 
 * All the comments are accessible in the right panel, by clicking on the "<< comment_icon" under the user icon. Clicking on the icon of the commented element highlights it in the model.
 
