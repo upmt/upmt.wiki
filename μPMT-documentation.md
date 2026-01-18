@@ -8,7 +8,7 @@ Please bear in mind that the current tool is in an early development phase, and 
 ​
 This page opens when you launch the application. It mainly gives you access to your projects. A project is a set of transcriptions of micro-phenomenology interviews, their respective specific descriptions, and the generic models that are associated.
 
-When you open the page there is one example project, extended from the simple modeling example proposed in [this article](https://clairepetitmengin.fr/onewebmedia/PCS%20-%20Analysis.pdf)). You can play with and modify this example project as you wish, it will always be reloaded in its initial state when you relaunch the tool.
+When you open the page there is one example project, extended from the simple modeling example proposed in [this article](https://clairepetitmengin.fr/onewebmedia/PCS%20-%20Analysis.pdf). You can play with and modify this example project as you wish, it will always be reloaded in its initial state when you relaunch the tool.
 
 The other projects are the projects you have created. You can create them by using the + button and creating a new projet or by opening an existing .upmt file.
 
