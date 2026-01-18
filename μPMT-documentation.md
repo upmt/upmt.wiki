@@ -96,9 +96,9 @@ One empty moment should be available in the modeling space.
 * Associate colors and comment to categories.
 
 * Change the type of abtraction relation by clicking on the menu of the relation (three dots). Three abstractions are available 
-** generic abstraction (default)
-** aggregation abstraction (e.g. to express that a category has an attribute)
-** specialization abstraction (e.g. to express that a category has an associated value)
+    * generic abstraction (default)
+    * aggregation abstraction (e.g. to express that a category has an attribute)
+    * specialization abstraction (e.g. to express that a category has an associated value)
 
 * Add a criterion to explain a relation by clicking on the text zone above it.
 
@@ -121,10 +121,10 @@ One empty moment should be available in the modeling space.
 # Misc
 
 * All main modeling elements are associated to an icon on the left of their name
-** specific synchronic categories (SSC) have a white S
-** generic synchronic categories have a black S
-** specific diachronic categories (moments) have a white D
-** generic diachronic categories have a black D (not available now)
+    * specific synchronic categories (SSC) have a white S
+    * generic synchronic categories have a black S
+    * specific diachronic categories (moments) have a white D
+    * generic diachronic categories have a black D (not available now)
 
 * Clicking on the icon of a modeling element toggles the highlight of this element
 
