@@ -32,6 +32,8 @@ Before modeling the experience described in the transcription of a micro-phenome
 ​
 The μPMT project editor view is divided in different sections.
 
+<img width="1282" height="670" alt="upmt00-project_editor" src="https://github.com/user-attachments/assets/76bb5b26-80aa-424c-8b4d-24e35c0addea" />
+
 *  The **Interview panel** (left)  contains a list of all the interviews of the project. Clicking on an interview opens it on the center panel. New interviews can be added from here.
 
 *  The **Generic synchronic model panel** (left) gives access to the generic synchronic model built from all the specific synchronic models in the project. It is called "Merged global generic model". It is composed of generic synchronic categories organized in a hierarchy, with three types of relations: generic abstraction, specialization, aggregation. For each category there are 2 number: the number of specific categories (instances) in the diachronic/synchronic specific model in the middle pane, and total number for all models diachronic/synchronic specific models. Clicking on these number gives access to the corresponding modeling elements in the middle pane. The generic synchronic categories can be reused (instanciated) by drag and dropping them in a specific synchronic model. The overview draws the hierarchy.
